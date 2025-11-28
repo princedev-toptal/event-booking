@@ -1,6 +1,6 @@
 ## Document Management System API
 
-This repository contains a Laravel 12 based backend for managing branches, departments, folders, document types and secure Cloudinary backed uploads with JWT-style authentication powered by Laravel Sanctum + HTTP-only refresh tokens.
+This repository contains a Laravel 12 based backend for managing branches, departments, folders, document types and secure Cloudinary backed uploads with token-based authentication powered by Laravel Sanctum + HTTP-only refresh tokens.
 
 ### Features
 - API versioning (`/api/v1/...`) enforced through a custom middleware.
@@ -88,3 +88,6 @@ tests/Feature & tests/Unit      # Automated coverage
 
 ## License
 MIT © 2025
+
+## Authour
+Prince
