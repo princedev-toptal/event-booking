@@ -18,18 +18,26 @@ This repository contains a Laravel 12 based backend for managing branches, depar
 ### Requirements
 - PHP 8.3+
 - Composer 2.6+
-- SQLite (default) or any Laravel-supported database
+- MongoDB (default) - MongoDB server must be running
 
 ### Installation
 ```bash
 composer install
-cp .env.example .env   # already prepared for SQLite
+cp .env.example .env   # configure MongoDB connection in .env
 php artisan key:generate
 ```
 
 ### Environment
-The `.env` file already includes the extra keys required by the system:
+The `.env` file should include MongoDB connection settings and other required keys:
 ```env
+DB_CONNECTION=mongodb
+DB_HOST=127.0.0.1
+DB_PORT=27017
+DB_DATABASE=event_booking
+DB_USERNAME=
+DB_PASSWORD=
+DB_AUTHENTICATION_DATABASE=admin
+
 API_VERSION=v1
 SANCTUM_ACCESS_TOKEN_TTL=60
 REFRESH_TOKEN_TTL_DAYS=30
@@ -38,7 +46,7 @@ CLOUDINARY_API_KEY=
 CLOUDINARY_API_SECRET=
 CLOUDINARY_UPLOAD_PRESET=
 ```
-Populate the Cloudinary credentials to enable real uploads.
+Populate the MongoDB connection details and Cloudinary credentials to enable functionality.
 
 ### Database & Seeding
 ```bash
